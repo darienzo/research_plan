@@ -1,24 +1,31 @@
 \documentclass{article}
 \usepackage[margin=1.0in]{geometry}
 \usepackage[mmddyyyy]{datetime}
-\newdate{rev_date}{07}{03}{2018}
+\newdate{rev_date}{06}{11}{2018}
 
 \usepackage[english]{babel}
 \usepackage{graphicx}
 \usepackage{subcaption}
 \usepackage{soul}
+\usepackage{xcolor}
 
 \usepackage{listings}
 \usepackage[T1]{fontenc}
 \usepackage{bigfoot} % to allow verbatim in footnote
 \usepackage[numbered,framed]{matlab-prettifier}
-\lstMakeShortInline[style=Matlab-editor]~
+\usepackage{longtable}
 
 \usepackage{blindtext}
 \usepackage{placeins}
 \usepackage{siunitx}
 \usepackage{amsmath}
 \usepackage{url}
+
+\lstMakeShortInline[style=Matlab-editor]~
+\newcommand{\cg}{\color{black!40}}
+\newcommand{\cb}{\color{blue}}
+\newcommand{\tb}{\textcolor{blue}}
+\newcommand{\cbl}{\color{blue!40}}
 
 \title{Research Summary and Schedule}
 \author{Elizabeth Benitez}
@@ -29,94 +36,115 @@
 \maketitle
 
 \section{Graduation Requirements}
-This table presents a rough outline of the PhD graduation requirements and when I plan to complete them.  Note that the preliminary exam and thesis defense dates are (probably optimistic) placeholders at this time.  I will be done with all coursework (barring any recommendations based on the outcome of my quals) by the end of this semester.  I plan to take quals in September.
+This table presents a rough outline of the PhD graduation requirements and when I plan to complete them.  Note that the preliminary exam and thesis defense dates are (probably optimistic) placeholders at this time.  I have completed all coursework requirements at this time and have passed the qualifying exams.
 
 \begin{table}[!htp]
 \centering
 \begin{tabular}{ | l | l | }
   \hline
-  Requirement       &   Date to be Completed By     \\
+  \textbf{Requirement}	&   \textbf{Date Completed By}	\\
   \hline
-  Classes           &   May 4, 2018                 \\
-  Qualifying Exams  &   September, 2018             \\
-  Preliminary Exam  &   January, 2019               \\
-  Thesis Defense    &   January, 2021               \\
+  Classes           	&   May 4, 2018                 \\
+  Qualifying Exams  	&   September 12, 2018    		\\
+  Preliminary Exam  	&   June, 2019                  \\
+  Thesis Defense    	&   May, 2021               	\\
   \hline  
 \end{tabular}
 \end{table}
 
 \section{Summary}
-My research goal is to study off-the-surface flow caused by the compression corner of Greg's model (the cone with slice and flap).  I plan to utilize what Greg has discovered to pinpoint interesting locations in the separation bubble and see how the flow is behaving off-the-surface.  It would also be interesting to look at how controlled perturbations evolve along the model by using a glow perturber with the FLDI.
+My research goal is to create an FLDI to obtain off-the-surface measurements in separated flow caused by the compression corner.  I plan to utilize what Sebastien has computed to pinpoint interesting locations in the separation bubble and see how the flow is behaving in the region in and around it.  I would primarily be using axisymmetric models, but also may run with a cone-with-slice-and-flap model to compare with 3D effects.  I am additionally intered in seeing how controlled perturbations evolve along the model by using a glow perturber with the FLDI.
 
-The first part of my plan involves making LDI measurements from the shock tube with Mark.  This will give me a baseline to compare the LDI and FLDI results on a simpler flow.  I then plan to convert the LDI into an FLDI and repeat those measurements.  To account for curved windows, I will talk to Prof. Collicot about using ray-tracing software.  Most likely I will need to iterate this process to gain confidence in the FLDI results and better understanding of setting up, aligning, and using the FLDI.  During this time it would also be good to solidify how I will traverse the laser.  I intend to spend most of May and June 2018 working on this process, and most likely some of July processing the data.
+The first part of my plan involves understanding the FLDI by conducting extensive bench testing in the shock tube room.  I have obtained optics software Zemax from Professor Collicott, and have used it to model the FLDI and design a system that works with the tunnel windows.  I need to continue conducting bench tests to gain confidence in the FLDI results and better understanding of setting up, aligning, and using the FLDI, and fine tuning the tunnel design once the appropriate lenses arrive.
 
-After gaining confidence in the FLDI with the shock tube, it will be getting close to quals, so I would like to spend a month or two studying full-time for those exams.  Based on previous tests, most of the topics covered I have not seen since undergrad/masters classes over 4 years ago, so there is a bit I have forgotten over time.
+Once I have confidence in the tunnel version of the FLDI, I can move on to running it in the BAM6QT.  Most likely, the first week the FLDI is used in the tunnel with be with the non-separating model so I can confirm that I am measuring fluctuations correctly with my apparatus (as compared to eigenfunctions computed by Sebastien).  I am hoping to have this first entry be in mid January.  If I can systematically measure the fluctuations perpendicular to the model axis and compare the results to the expected eigenfunctions, I may write a paper on this (including the FLDI bench test results and modifications made to work with the curved window).
 
-Once quals are over, I can move on running with the FLDI in the BAM6QT.  Most likely, the first week the FLDI is used in the tunnel with be with Brandon's flared cone so I can confirm that I am measuring 2nd mode waves correctly with my apparatus.  I am hoping to have this first entry be in mid September.  If I can systematically measure the 2nd mode waves perpendicular to the model axis and compare the results to the expected eigenfunctions, I will write a \textbf{paper} on this.
+I would then want to run the FLDI with separation bubble.  I plan to have PCBs installed in addition to the FLDI, and also use either TSP and infrared imaging (pending what material the model is made from).  If interesting results are obtained, I may write another paper on these (can collaborate with Sebastien to include computational results).
 
-I would then want to run the FLDI with the cone with slice and flap.  In my first entry with this model I would like to attempt to repeat some of Greg's results, with added measurements from the FLDI.  I plan to have PCBs installed in addition to the FLDI, but due to the requirements of the laser most likely cannot also have TSP (since the TSP for the 3D model requires it at an angle that prevents the FLDI from seeing the bubble).
+After a few entries of the model alone, I would want to incorporate the glow perturber to insert controlled perturbations.  I can then measure any resulting amplifications with the FLDI and PCB measurements.  Running with the glow perturber will most likely take several entries as well.  If this results in good data, another paper can be written on it.
 
-After a few entries of the model alone, I would want to incorporate the glow perturber to insert controlled perturbations.  I can then measure any resulting amplifications with the FLDI.  Running with the glow perturber will most likely take several entries as well, probably beginning with a simpler model like the flared cone before running with the cone with slice and flap.
+At some point in between these runs, I may want to investigate the separation bubble on the cone-with-slice-and-flap model and compare results with the axisymmetric model.  This comparison could potentially be turned into another paper.
 
-At some point in between these runs, I may want to investigate the separation bubble on an axisymmetric model and compare results with calculations by Sebastien.  This could potentially be turned into another \textbf{paper}.
+As a note, the FLDI can only measure one point in space over the course of a run.  Therefore, I can either measure one location with several run conditions, or multiple locations with one set run condition.  I will most likely need multiple tunnel entries to get a good variation of run conditions and physical locations.  I also don't expect everything to work perfectly the first time, so as I gain experience running with the FLDI I may want to repeat older tests to get better quality data.
 
-As a note, for each entry I can expect between 20-40 runs.  The FLDI can only measure one point in space over the course of a run.  Therefore, I can either measure one location with several run conditions, or multiple locations with one set run condition.  I will most likely need multiple tunnel entries to get a good variation of run conditions and physical locations.
+\FloatBarrier
+\section{Current Schedule}
+Below is a schedule including details from the past several months and for the next few months, as well as some broad ideas for the remainder of my degree.  It is flexible and will change as the dates get closer and other students and customers go on the tunnel schedule.  It also is contingent on getting good data from every entry, so will be updated as the results are obtained and analyzed.
 
-Another consideration includes running Greg's model at the AFRL Mach 6 with their FLDI for comparison purposes.  Dr. Jewel suggested this to me last year, and although the AFRL tunnel is not quiet it may be interesting to compare runs between it and non-quiet runs from the BAM6QT.
-
-\section{Tentative Schedule}
-Note that this is a first-pass, highly flexible attempt at a schedule for the next few months and some broad ideas for the next two years.  Everything about it can (and most likely will) change as the dates get closer and other students and customers go on the tunnel schedule.
-
-\begin{table}[!htp]
-\centering
-\begin{tabular}{ | l | c | l | }
+\begin{centering}
+\begin{longtable}{ | l | c | l | }
   \hline
-  \textbf{2018 Dates}       &   \textbf{Location}   &   \textbf{Plan}                                 \\
+  \textbf{2017 Dates}       &	\textbf{Location}	&   \textbf{Work}                               \\
   \hline
-  Today     -   April 27th  &   \textbf{Purdue}     &   Spring 2018 Classes                           \\
-  April 30th-   May 4th     &   \textbf{Purdue}     &   Final Exams/Presentations                     \\
-  May 8th   -   May 11th    &   \textbf{Purdue}     &   Take LDI shock measurements                   \\
-  May 14th  -   May 28th    &   \textbf{Purdue}     &   Convert LDI to FLDI and compute window effects\\
-  May 28th  -   June 1st    &   \textbf{Purdue}     &   Take FLDI shock measurements                  \\
-  June 1st  -   June 8th    &   Canada              &   Vacation                                      \\
-  Early June			    &   Dayton              &   More window analysis/process shock data       \\
-  Late June 				&	Purdue				&	More work with shock tube			          \\
-  Early July -   Early Sept.&   Dayton              &   Study for quals                               \\
-  Mid Summer                &   \textbf{Purdue}     &   Run 520 model                                 \\
-  Early September           &   \textbf{Purdue}     &   Take quals                                    \\
-  Sept 17th -   Sept 21st   &   \textbf{Purdue}     &   Prep flared cone                              \\
-  Sept 24th -   Sept 28th   &   \textbf{Purdue}     &   Run tunnel                                    \\
-  October                   &   Dayton              &   Process data and plan future tests            \\
-  November                  &   \textbf{Purdue}     &   Prep cone with slice and flap                 \\
-  November                  &   \textbf{Purdue}     &   Run tunnel                                    \\
-  December                  &   Purdue/Dayton       &   More runs with cone with slice and flap       \\
-  December                  &   Dayton              &   Put together prelim presentation and proposal \\
+  \cg Aug		-	Jan		&	\cbl Purdue		&	\cg Classes										\\
+  \textbf{2018 Dates}       &	\textbf{Location}	&   \textbf{Work}                               \\
+  \hline
+  \cg Jan		-	May 5	&	\cbl Purdue		&	\cg Classes										\\
+  \cg May 8		-	May 11	&   \cbl Purdue  	&   \cg LDI tone test, order FLDI lenses          	\\
+  \cg May 14	-	May 25	&   \cbl Purdue  	&   \cg Convert LDI to FLDI and run tone and start setting up jet tests		\\
+  \cg May 29	-	Jun 1	&   \cbl Purdue		&   \cg Debugging FLDI                     		  	\\
+  \cg Jun 1		-	Jun 8	&   \cg Canada		&   \cg Vacation                                  	\\
+  \cg Jun 11	-	Jun 15	&	\cbl Purdue		&	\cg FLDI jet tests for sensitivity characterization\\
+  \cg Jun 18	-	Jun 22	&	\cbl Purdue		&	\cg More FLDI jet tests and debugging		  	\\
+  \cg Jun 25	-	Jun 29	&	\cbl Purdue		&	\cg FLDI tone test, model in Zemax  		  	\\
+  \cg Jul 		-	Sept	&   \cg Dayton		&   \cg Study for quals                           	\\
+  \cg Sept 10	-	Sept 14	&   \cbl Purdue		&   \cg Take quals, look over FLDI references     	\\
+  \cg Sept 17	-	Sept 21	&   \cbl Purdue		&   \cg FLDI jet tests for sensitivity characterization\\
+  \cg Sept 24	-	Sept 28	&   \cbl Purdue		&   \cg Prep non-separating model                 	\\
+  \cg Oct 1		-	Oct 5	&   \cbl Purdue		&   \cg Run tunnel with non-separating model      	\\
+  \cg Oct 9		-	Oct 12	&   \cg Dayton		&   \cg Process data from test, send to Sebastien 	\\
+  \cg Oct 15	-	Oct 19	&   \cbl Purdue		&   \cg More data processing, start designing 10$^{\circ}$ model			\\
+  \cg Oct 22	-	Oct 26	&   \cbl Purdue		&   \cg Compare FLDI results to literature, start developing FLDI for tunnel	\\
+  \cg Oct 29	-	Nov 2	&	\cbl Purdue		&	\cg Shock tube tests for FLDI, finish modelling tunnel window			  	\\
+  Nov 5		-	Nov 9	&	Dayton				&	Study off-axis effects, order lenses for tunnel	\\
+  Nov 13	-	Nov 16	&	\cb Purdue			&	Plan window tests								\\
+  Nov 19	-	Nov 21	&	Dayton				&	Eigenfunction response estimation				\\
+  Nov 26	-	Nov 30	&   \cb Purdue			&   Build tunnel FLDI								\\
+  Dec 3		-	Dec 7	&   \cb Purdue			&   Run tunnel FLDI sensitivity tests				\\
+  Dec 10	-	Dec 14	&   \cb Purdue			&   Continue tunnel FLDI sensitivity tests			\\
+  Dec 17	-	Dec 21	&   Dayton			    &   Analyze tunnel FLDI sensitivity tests			\\
+  Dec 23	-	Jan 2   &   Oregon				&   Holidays					                   	\\
   \hline  
-  \textbf{2019 Dates}       &   \textbf{Location}   &   \textbf{Plan}                                 \\
+  \textbf{2019 Dates}   &   \textbf{Location}   &   \textbf{Work}                                 	\\
   \hline
-  January                   &   \textbf{Purdue}     &   Take preliminary exam                         \\
-  Winter and Spring         &   Purdue/Dayton       &   More data collection/processing with FLDI (axisymmetric model?)     \\
-  Summer                    &   Purdue/Dayton       &   Start learning glow perturber and plan how to use                       \\
-  Fall                      &   Purdue/Dayton       &   Run flared cone with glow perturber           \\
+  Jan 2		-	Jan 4	&   Dayton				&   Continue analyzing tests, plan FLDI tunnel runs \\
+  Jan 7		-	Jan 11  &   \cb Purdue			&   Prep non-separating model			            \\
+  Jan 14	-	Jan 18  &   \cb Purdue			&   Run non-separating model with FLDI              \\
+  Jan 21	-	Jan 25  &   Dayton				&   Process data from test							\\
+  Feb					&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (non-separating model)	\\
+  Mar		-	Apr		&   \tb{Purdue}/Dayton	&   Plan and run 10$^{\circ}$ model					\\
+  Mar 10	-	Mar 16	&	Boston				&	Vacation										\\
+  May	                &   Dayton              &   Put together prelim presentation and proposal 	\\
+  June                  &   \cb Purdue			&   Take preliminary exam                         	\\
+  Summer				&	\tb{Purdue}/Dayton	&	Continue taking data on 10$^{\circ}$ model		\\
+  Aug 5		-	Aug 9	&	San Diego			&	NDSEG conference								\\
+  Fall					&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (10$^{\circ}$ model)	\\
+  Fall	                &   \tb{Purdue}/Dayton	&   Start learning glow perturber and plan how to use\\
   \hline  
-  \textbf{2020 Dates}       &   \textbf{Location}   &   \textbf{Plan}                                 \\
+  \textbf{2020 Dates}   &   \textbf{Location}   &   \textbf{Work}                                 	\\
   \hline
-  Winter and Spring         &   Purdue/Dayton       &   Run cone with slice and flap with glow perturber                 \\
-  Summer                    &   Dayton              &   Make some runs at AFRL                        \\
-  Fall                      &   Purdue/Dayton       &   Write thesis                                  \\
+  Jan 6		-	Jan 10	&	Orlando				&	AIAA SciTech conference?						\\
+  Winter and Spring     &   \tb{Purdue}/Dayton	&   Run 10$^{\circ}$ cone with glow perturber		\\
+  June					&	???					&	AIAA Aviation conference?						\\
+  Summer				&   \tb{Purdue}/Dayton	&   Run cone with slice and flap 	                \\
+  Summer				&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (glow perturber)		\\
+  Fall                  &   \tb{Purdue}/Dayton  &   Write thesis                                  	\\
   \hline  
-  \textbf{2021 Dates}       &   \textbf{Location}   &   \textbf{Plan}                                 \\
+  \textbf{2021 Dates}	&   \textbf{Location}   &   \textbf{Work}                                 	\\
   \hline
-  January                   &   \textbf{Purdue}     &   Thesis defense                                \\
+  Jan 11	-	Jan 15	&	Nashville			&	AIAA SciTech conference?						\\
+  Winter and Spring		&   \tb{Purdue}/Dayton	&   Write thesis                                  	\\
+  May                   &   \cb Purdue			&   Thesis defense									\\
   \hline
-\end{tabular}
-\end{table}
+\end{longtable}
+\end{centering}
 
+\FloatBarrier
 \section{Scheduling Notes}
-This is an extremely rough plan and schedule.  As I obtain results from the tunnel, the specifics of what is of interest may change, and I will update this with more specifics as that happens.
+This is an extremely rough plan and schedule.  As I obtain results from the tunnel, the specifics of what is of interest may change, and I will update this with more details as that happens.
 
-While I am collecting data after passing quals, in general I can run on a rough 3- to 4-week cycle where I am at Purdue for 2 weeks prepping and running the model, and then am in Dayton for a week or two processing data, writing up results, reading papers, and planning future runs.  For long times in between runs (pending tunnel schedule and customers), I can alternate individual weeks at Purdue and Dayton.  This would allow me to have adequate interaction with the lab and machinists while continually moving my research forward.  Additionally, since I am driving distance away, should anything come up I can be at Purdue within 3 hours any day.
+While I am collecting data after passing quals, in general I can run on a rough 3- to 4-week cycle where I am at Purdue for 2 weeks prepping and running the model, and then am in Dayton for a week or two processing data, writing up results, reading papers, and planning future runs.  For long times in between runs (pending tunnel schedule and customers), I can alternate individual weeks at Purdue and Dayton.  This would allow me to have adequate interaction with the lab and machinists, participate in tunnel maintenance, and move my research forward.  Additionally, since I am driving distance away, should anything come up I can be at Purdue within 3 hours any day.
 
-My long-term goal is to work in Dr. Kimmel's group, AFRL/RQHF.  While talking to Dr. Borg and Dr. Jewel (who will be on my committee), it sounds like Dr. Borg will replace Dr. Kimmel upon his retirement in a few years.  I am hoping to be hired after graduation as a DR-II in his branch, and therefore if any of Dr. Kimmel, Dr. Borg, or Dr. Jewel have suggestions about my research, I would like to be flexible enough to incorporate them into my work.  Additionally, if possible I would also like to spend some of the time that I already have earmarked as being in Dayton working on my graduate research at the office at AFRL as opposed to in my home (pending approval by Dr. Borg).  This would allow me to make stronger connections with that team by physically being there part of the time.
+My long-term goal is to work in Dr. Kimmel's group, AFRL/RQHF.  While talking to Dr. Borg and Dr. Jewell (who is on my committee), it sounds like Dr. Borg will replace Dr. Kimmel upon his retirement in a few years.  I am hoping to be hired after graduation as a DR-II in his branch, and therefore if any of Dr. Kimmel, Dr. Borg, or Dr. Jewell have suggestions about my research, I would like to be flexible enough to incorporate them into my work.
 
 \end{document}
