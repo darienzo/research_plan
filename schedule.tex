@@ -1,7 +1,6 @@
 \documentclass{article}
 \usepackage[margin=1.0in]{geometry}
 \usepackage[mmddyyyy]{datetime}
-\newdate{rev_date}{06}{11}{2018}
 
 \usepackage[english]{babel}
 \usepackage{graphicx}
@@ -29,14 +28,14 @@
 
 \title{Research Summary and Schedule}
 \author{Elizabeth Benitez}
-\date{\displaydate{rev_date}}
+\date{\today}
 
 \begin{document}
 
 \maketitle
 
 \section{Graduation Requirements}
-This table presents a rough outline of the PhD graduation requirements and when I plan to complete them.  Note that the preliminary exam and thesis defense dates are (probably optimistic) placeholders at this time.  I have completed all coursework requirements at this time and have passed the qualifying exams.
+This table presents a rough outline of the PhD graduation requirements and when I plan to complete them.  I have completed all coursework requirements at this time and have passed the qualifying exams.  The thesis defense date is just a placeholder at this time, and might change.
 
 \begin{table}[!htp]
 \centering
@@ -44,26 +43,26 @@ This table presents a rough outline of the PhD graduation requirements and when 
   \hline
   \textbf{Requirement}	&   \textbf{Date Completed By}	\\
   \hline
-  Classes           	&   May 4, 2018                 \\
-  Qualifying Exams  	&   September 12, 2018    		\\
-  Preliminary Exam  	&   June, 2019                  \\
+  Classes           	&   May 2018                 	\\
+  Qualifying Exams  	&   September 2018    			\\
+  Preliminary Exam  	&   September 2019             \\
   Thesis Defense    	&   May, 2021               	\\
   \hline  
 \end{tabular}
 \end{table}
 
 \section{Summary}
-My research goal is to create an FLDI to obtain off-the-surface measurements in separated flow caused by the compression corner.  I plan to utilize what Sebastien has computed to pinpoint interesting locations in the separation bubble and see how the flow is behaving in the region in and around it.  I would primarily be using axisymmetric models, but also may run with a cone-with-slice-and-flap model to compare with 3D effects.  I am additionally intered in seeing how controlled perturbations evolve along the model by using a glow perturber with the FLDI.
+My research goal is to create an FLDI to obtain off-the-surface measurements in separated flow caused by a compression corner.  I plan to utilize what Sebastien has computed to pinpoint interesting locations in the separation bubble and see how the flow is behaving in the region in and around it.  I would primarily be using axisymmetric models, but also may run with a cone-with-slice-and-flap model to compare with 3D effects.  I am additionally interested in seeing how controlled perturbations evolve along the model by using a glow perturber with the FLDI.
 
 The first part of my plan involves understanding the FLDI by conducting extensive bench testing in the shock tube room.  I have obtained optics software Zemax from Professor Collicott, and have used it to model the FLDI and design a system that works with the tunnel windows.  I need to continue conducting bench tests to gain confidence in the FLDI results and better understanding of setting up, aligning, and using the FLDI, and fine tuning the tunnel design once the appropriate lenses arrive.
 
-Once I have confidence in the tunnel version of the FLDI, I can move on to running it in the BAM6QT.  Most likely, the first week the FLDI is used in the tunnel with be with the non-separating model so I can confirm that I am measuring fluctuations correctly with my apparatus (as compared to eigenfunctions computed by Sebastien).  I am hoping to have this first entry be in mid January.  If I can systematically measure the fluctuations perpendicular to the model axis and compare the results to the expected eigenfunctions, I may write a paper on this (including the FLDI bench test results and modifications made to work with the curved window).
+Once I have confidence in the tunnel version of the FLDI, I can move on to running it in the BAM6QT.  Most likely, the first week the FLDI is used in the tunnel with be with a straight 7$^{\circ}$ cone so I can confirm that I am measuring fluctuations correctly with my apparatus (as compared to eigenfunctions computed in STABL).  This first entry will be in late January.  If I can systematically measure the fluctuations perpendicular to the model axis and compare the results to the expected eigenfunctions, I may write a \textbf{conference paper} on this (including the FLDI bench test results and modifications made to work with the curved window).
 
-I would then want to run the FLDI with separation bubble.  I plan to have PCBs installed in addition to the FLDI, and also use either TSP and infrared imaging (pending what material the model is made from).  If interesting results are obtained, I may write another paper on these (can collaborate with Sebastien to include computational results).
+Next would be testing with the non-separating model.  I can repeat the analysis I did above using the eigenfunctions computed by Sebastien.  After that, I would then want to run the FLDI with separation bubble.  I plan to have PCBs installed in addition to the FLDI, and also use infrared imaging to get heat transfer data.  If interesting results are obtained, I may write another \textbf{conference paper} on these (can collaborate with Sebastien to include computational results).
 
-After a few entries of the model alone, I would want to incorporate the glow perturber to insert controlled perturbations.  I can then measure any resulting amplifications with the FLDI and PCB measurements.  Running with the glow perturber will most likely take several entries as well.  If this results in good data, another paper can be written on it.
+After a few entries of the model alone, I would want to incorporate the glow perturber to insert controlled perturbations.  I can then measure any resulting amplifications with the FLDI and PCB measurements.  Running with the glow perturber will most likely take several entries as well.  If this results in good data, another \textbf{conference paper} can be written on it.
 
-At some point in between these runs, I may want to investigate the separation bubble on the cone-with-slice-and-flap model and compare results with the axisymmetric model.  This comparison could potentially be turned into another paper.
+At some point in between these runs, I may want to investigate the separation bubble on the cone-with-slice-and-flap model and compare results with the axisymmetric model.  This comparison could potentially be turned into another \textbf{conference paper}.
 
 As a note, the FLDI can only measure one point in space over the course of a run.  Therefore, I can either measure one location with several run conditions, or multiple locations with one set run condition.  I will most likely need multiple tunnel entries to get a good variation of run conditions and physical locations.  I also don't expect everything to work perfectly the first time, so as I gain experience running with the FLDI I may want to repeat older tests to get better quality data.
 
@@ -96,27 +95,30 @@ Below is a schedule including details from the past several months and for the n
   \cg Oct 15	-	Oct 19	&   \cbl Purdue		&   \cg More data processing, start designing 10$^{\circ}$ model			\\
   \cg Oct 22	-	Oct 26	&   \cbl Purdue		&   \cg Compare FLDI results to literature, start developing FLDI for tunnel	\\
   \cg Oct 29	-	Nov 2	&	\cbl Purdue		&	\cg Shock tube tests for FLDI, finish modelling tunnel window			  	\\
-  Nov 5		-	Nov 9	&	Dayton				&	Study off-axis effects, order lenses for tunnel	\\
-  Nov 13	-	Nov 16	&	\cb Purdue			&	Plan window tests								\\
-  Nov 19	-	Nov 21	&	Dayton				&	Eigenfunction response estimation				\\
-  Nov 26	-	Nov 30	&   \cb Purdue			&   Build tunnel FLDI								\\
-  Dec 3		-	Dec 7	&   \cb Purdue			&   Run tunnel FLDI sensitivity tests				\\
-  Dec 10	-	Dec 14	&   \cb Purdue			&   Continue tunnel FLDI sensitivity tests			\\
-  Dec 17	-	Dec 21	&   Dayton			    &   Analyze tunnel FLDI sensitivity tests			\\
-  Dec 23	-	Jan 2   &   Oregon				&   Holidays					                   	\\
+  \cg Nov 5		-	Nov 9	&	\cg Dayton		&	\cg Study off-axis effects, present FLDI update to Prof. Schneider				\\
+  \cg Nov 13	-	Nov 16	&	\cbl Purdue		&	\cg Order lenses for tunnel, collect more sensitivity data			\\
+  \cg Nov 19	-	Nov 21	&	\cg Dayton		&	\cg Create eigenfunction response estimation script 						\\
+  \cg Nov 26	-	Nov 30	&   \cbl Purdue		&   \cg Conduct initial window tests				\\
+  \cg Dec 3		-	Dec 7	&   \cbl Purdue		&   \cg Run more FLDI sensitivity tests				\\
+  \cg Dec 10	-	Dec 14	&   \cbl Purdue		&   \cg Continue tunnel FLDI sensitivity tests		\\
+  \cg Dec 17	-	Dec 21	&   \cg Dayton		&   \cg Conduct more window sensitivity tests		\\
+  \cg Dec 23	-	Jan 4   &   \cg Oregon		&   \cg Holidays				                   	\\
   \hline  
-  \textbf{2019 Dates}   &   \textbf{Location}   &   \textbf{Work}                                 	\\
+  \textbf{2019 Dates}   	&   \textbf{Location}   &   \textbf{Work}                              	\\
   \hline
-  Jan 2		-	Jan 4	&   Dayton				&   Continue analyzing tests, plan FLDI tunnel runs \\
-  Jan 7		-	Jan 11  &   \cb Purdue			&   Prep non-separating model			            \\
-  Jan 14	-	Jan 18  &   \cb Purdue			&   Run non-separating model with FLDI              \\
-  Jan 21	-	Jan 25  &   Dayton				&   Process data from test							\\
-  Feb					&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (non-separating model)	\\
-  Mar		-	Apr		&   \tb{Purdue}/Dayton	&   Plan and run 10$^{\circ}$ model					\\
+  \cg Jan 7		-	Jan 11  &   \cbl Purdue		&   \cg Window tests and debugging beams	        \\
+  Jan 14	-	Jan 18  &   Dayton				&   Run non-separating model with FLDI              \\
+  Jan 21	-	Jan 25  &   \cb Purdue			&   Prep model for entry							\\
+  Jan 28	-	Feb 1   &   \cb Purdue			&   Run 7$^{\circ}$ straight cone entry				\\
+  Feb 4		-	Feb 8   &   Dayton				&   Process data from test							\\
+  Feb					&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (straight cone)			\\
+  Mar					&   \cb Purdue			&   Prep and run non-separating model entry			\\
   Mar 10	-	Mar 16	&	Boston				&	Vacation										\\
-  May	                &   Dayton              &   Put together prelim presentation and proposal 	\\
-  June                  &   \cb Purdue			&   Take preliminary exam                         	\\
-  Summer				&	\tb{Purdue}/Dayton	&	Continue taking data on 10$^{\circ}$ model		\\
+  Apr				    &   Dayton				&   Process data from test							\\
+  May		-	Jun		&   \tb{Purdue}/Dayton	&   Plan and run 10$^{\circ}$ model					\\
+  Jul		-	Aug     &   Dayton              &   Put together prelim presentation and proposal 	\\
+  Jul		-	Aug 	&	\tb{Purdue}			&	Continue taking data on 10$^{\circ}$ model		\\
+  Sept                  &   \cb Purdue			&   Take preliminary exam                         	\\
   Aug 5		-	Aug 9	&	San Diego			&	NDSEG conference								\\
   Fall					&	\tb{Purdue}/Dayton	&	Write abstract for AIAA (10$^{\circ}$ model)	\\
   Fall	                &   \tb{Purdue}/Dayton	&   Start learning glow perturber and plan how to use\\
