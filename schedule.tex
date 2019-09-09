@@ -45,8 +45,8 @@ This table presents a rough outline of the PhD graduation requirements and when 
   \hline
   Classes           	&   May 2018                 	\\
   Qualifying Exams  	&   September 2018    			\\
-  Preliminary Exam  	&   September 2019             \\
-  Thesis Defense    	&   May, 2021               	\\
+  Preliminary Exam  	&   September 2019             	\\
+  Thesis Defense    	&   May 2021            	   	\\
   \hline  
 \end{tabular}
 \end{table}
@@ -54,17 +54,29 @@ This table presents a rough outline of the PhD graduation requirements and when 
 \section{Summary}
 My research goal is to create an FLDI to obtain off-the-surface measurements in separated flow caused by a compression corner.  I plan to utilize what Sebastien has computed to pinpoint interesting locations in the separation bubble and see how the flow is behaving in the region in and around it.  I would primarily be using axisymmetric models, but also may run with a cone-with-slice-and-flap model to compare with 3D effects.  I am additionally interested in seeing how controlled perturbations evolve along the model by using a glow perturber with the FLDI.
 
-The first part of my plan involves understanding the FLDI by conducting extensive bench testing in the shock tube room.  I have obtained optics software Zemax from Professor Collicott, and have used it to model the FLDI and design a system that works with the tunnel windows.  I need to continue conducting bench tests to gain confidence in the FLDI results and better understanding of setting up, aligning, and using the FLDI, and fine tuning the tunnel design once the appropriate lenses arrive.
+The first part of my plan involves understanding the FLDI by conducting extensive bench testing in the shock tube room.  I have obtained optics software Zemax from Professor Collicott, and have used it to model the FLDI and design a system that works with the tunnel windows.  I have also conducted bench tests to gain confidence in the FLDI results and better understanding of setting up, aligning, and using the FLDI.  Tests have also been conducted with the contoured tunnel windows to observe their effect on the system.
 
-Once I have confidence in the tunnel version of the FLDI, I can move on to running it in the BAM6QT.  Most likely, the first week the FLDI is used in the tunnel with be with a straight 7$^{\circ}$ cone so I can confirm that I am measuring fluctuations correctly with my apparatus (as compared to eigenfunctions computed in STABL).  This first entry will be in late January.  If I can systematically measure the fluctuations perpendicular to the model axis and compare the results to the expected eigenfunctions, I may write a \textbf{conference paper} on this (including the FLDI bench test results and modifications made to work with the curved window).
+Now that I have confidence in the tunnel version of the FLDI, I have moved on to running it in the BAM6QT.  The first week the FLDI was used in the tunnel was with a straight 7$^{\circ}$ cone.  Second mode fluctuations were measured off-the-surface of the model axis and compared to the computed eigenfunctions.  I wrote and submitted an abstract for a SciTech \textbf{conference paper} on this (including the FLDI bench test results and modifications made to work with the curved window).
 
-Next would be testing with the non-separating model.  I can repeat the analysis I did above using the eigenfunctions computed by Sebastien.  After that, I would then want to run the FLDI with separation bubble.  I plan to have PCBs installed in addition to the FLDI, and also use infrared imaging to get heat transfer data.  If interesting results are obtained, I may write another \textbf{conference paper} on these (can collaborate with Sebastien to include computational results).
+I have now begun testing with the non-separating model.  I first need to run a variety of Reynolds numbers and look at PCB-measured pressure fluctuations and IR-measured heat transfer to get an overall idea of the flowfied.  After that, I would then want to run the FLDI with separation bubble.  Due to no clear separation bubble determination from the surface pressure and heat transfer measurements, a Schlieren system will be used to attempt to directly view the separation bubble.  Additionally, Kulites may be used to try to measure the surface static pressures.  I plan to write another \textbf{conference paper} on the 10$^{\circ}$ cone-cylinder-flare measurements (can collaborate with Sebastien to include computational results).
 
-After a few entries of the model alone, I would want to incorporate the glow perturber to insert controlled perturbations.  I can then measure any resulting amplifications with the FLDI and PCB measurements.  Running with the glow perturber will most likely take several entries as well.  If this results in good data, another \textbf{conference paper} can be written on it.
-
-At some point in between these runs, I may want to investigate the separation bubble on the cone-with-slice-and-flap model and compare results with the axisymmetric model.  This comparison could potentially be turned into another \textbf{conference paper}.
+After several entries of the model alone, I want to incorporate the glow perturber to insert controlled perturbations in the flow.  I can then measure any resulting amplifications with the FLDI and PCB measurements.  Running with the glow perturber will most likely take several entries as well.  If this results in good data, another \textbf{conference paper} can be written on it.
 
 As a note, the FLDI can only measure one point in space over the course of a run.  Therefore, I can either measure one location with several run conditions, or multiple locations with one set run condition.  I will most likely need multiple tunnel entries to get a good variation of run conditions and physical locations.  I also don't expect everything to work perfectly the first time, so as I gain experience running with the FLDI I may want to repeat older tests to get better quality data.
+
+\FloatBarrier
+\subsection{Optional/Future Endeavors}
+Below are a list of potential other projects/ideas that can be done related to my disseration (in no particular order).  I will try to do what I can of these, but am not committing to completing them during my PhD.
+\begin{enumerate}
+	\item Actuated FLDI (purchase and test actuated micrometers to allow FLDI to take measurements in multiple locations during a run)
+	\item Shock measurements (get more shock tube data with FLDI)
+	\item IR window FLDI (try using FLDI with IR windows to see if it improved calibration issue)
+	\item Schlieren (get Schlieren to work with BAM6QT)
+	\item Ultrasonic transducer sensitivity measurements (use AFRL ultrasonic transducer to measure sensitivity of FLDI)
+	\item Ultrasonic transducer driven perturbations (test out off-the-shelf ultrasonic transducer with 7$^{\circ}$ straight cone; if successful, run with custom transducer in cone-cylinder-flare)
+	\item Low-Pressure Kulites (design and run cylinder-flare section to work with low-pressure Kulites for static pressure measurements)
+	\item Radius of curvature corner measurements (use Zygot to measure radius of curvature at corners of cone-cylinder-flare model to get more accurate computational mesh)
+\end{enumerate}
 
 \FloatBarrier
 \section{Current Schedule}
@@ -117,7 +129,7 @@ Below is a schedule including details from the past several months and for the n
   \cg Mar 4		-	Mar 8	&	\cg Dayton		&	\cg Finish lit review, write up FLDI instructions, create FLDI drawing 	\\
   \cg Mar 11	-	Mar 16	&	\cg Boston		&	\cg Vacation									\\
   \cg Mar 18	-	Mar 22	&   \cbl Purdue		&   \cg Prep run non-separating model entry,		\\
-  							&					&	\cg write 2020 AIAA Scitech abstract			\\
+  							&					&	\cg write 2020 AIAA SciTech abstract			\\
   \cg\hl{Mar 25-	Mar 29}	&   \cbl\hl{Purdue}	&   \cg\hl{Run tunnel with non-separating model and FLDI (entry 3)}				\\
   \cg Apr 1		-	Apr 5   &   \cg Dayton		&   \cg Process data from test, finish AIAA abstract\\
   \cg Apr 8		-	Apr 12	&   \cbl Purdue		&   \cg Run tunnel with glow perturber cone and FLDI with Greg, 	\\
@@ -126,34 +138,50 @@ Below is a schedule including details from the past several months and for the n
   \cg Apr 22	-	Apr 26  &   \cbl Purdue		&   \cg Redo photoreceiver frequency tests			\\
   \cg Apr 29	-	May 3	&   \cg Dayton		&   \cg Continue data processing for cone and 3.5$^{\circ}$ flare models\\
   \cg May 6		-	May 10	&   \cg Dayton		&   \cg Rerun STABL for straight cone case			\\
-  May 13	-	May 17		&   \cb Purdue		&   Prep model for entry, run FLDI with suction	with Phil					\\
-  \hl{May 20-	May 25}		&   \cb\hl{Purdue}	&   \hl{Run tunnel with 7$^{\circ}$ straight cone again (entry 4)}				\\
-  May 27	-	May 31	    &   Dayton			&   Process data from test							\\
-  Jun 3		-	Jun 7		&   \cb Purdue		&   Prep 10$^{\circ}$ model							\\
-  \hl{Jun 10	-	Jun 14}	&   \cb \hl{Purdue}	&   \hl{Run tunnel with 10$^{\circ}$ model and FLDI (entry 5)}				\\
-  Jun 17	-	Jun 21		&   Dayton			&   Process data from test							\\
-  Jun 24	-	Jun 28	    &   \cb Purdue		&   Prep 10$^{\circ}$ model							\\
-  Jul 1		-	Jul 5		&   Canada			&   Vacation                                  		\\
-  \hl{Jul 8	-	Jul 12}		&	\cb\hl{Purdue}	&	\hl{Run tunnel with 10$^{\circ}$ model (entry 6)}\\
-  Jul 15	-	Jul 19		&	Dayton			&	Process data from test							\\
-  Jul 22	-	Jul 26		&	Dayton			&	Process data from test and prepare for NDSEG conference				\\
-  Jul 29	-	Aug 2		&	\cb Purdue		&	Hypersonics conference							\\
-  Aug 5		-	Aug 9		&	San Diego		&	NDSEG conference								\\
-  Aug 12	-	Aug 16		&	Dayton			&	Prepare prelim report and presentation			\\
-  Aug 19	-	Aug 23		&	\cb Purdue		&	Prepare prelim report and presentation			\\
-  Aug 26	-	Aug 30		&	Dayton			&	Prepare prelim report and presentation			\\
-  Sept                  	&   \cb Purdue		&   Take preliminary exam                         	\\
-  Fall						&	\tb{Purdue}/Dayton	&	Write 2020 AIAA Aviation abstract (10$^{\circ}$ model)					\\
-  Fall	                	&   \tb{Purdue}/Dayton	&   Start learning glow perturber and plan how to use						\\
+  \cg May 13	-	May 17	&   \cbl Purdue		&   \cg Prep model for entry, run FLDI with suction	with Phil					\\
+  \cg\hl{May 20-	May 25}	&   \cbl\hl{Purdue}	&   \cg\hl{Run tunnel with 7$^{\circ}$ straight cone again (entry 4)}				\\
+  \cg May 27	-	May 31	&   \cg Dayton		&   \cg Process data from entry 4					\\
+  \cg Jun 3		-	Jun 7	&   \cbl Purdue		&   \cg Prep 10$^{\circ}$ model						\\
+  \cg\hl{Jun 10	-	Jun 14}	&   \cbl\hl{Purdue}	&   \cg\hl{Run tunnel with 10$^{\circ}$ model with IR and PCBs (entry 5)}		\\
+  \cg Jun 17	-	Jun 21	&   \cg Dayton		&   \cg Process data from entry 5					\\
+  \cg Jun 24	-	Jun 28	&   \cbl Purdue		&   \cg Analyze heat transfer data, prep 10$^{\circ}$ model					\\
+  \cg Jul 1		-	Jul 5	&   \cg Canada		&   \cg Vacation                               		\\
+  \cg\hl{Jul 8	-	Jul 12}	&	\cbl\hl{Purdue}	&	\cg\hl{Run tunnel with 10$^{\circ}$ model with PCBS and Schlieren (entry 6)}\\
+  \cg Jul 15	-	Jul 19	&	\cg Dayton		&	\cg Process data from entry 6					\\
+  \cg Jul 22	-	Jul 26	&	\cg Dayton		&	\cg Process data from entry 6 and prepare for NDSEG conference		\\
+  \cg Jul 29	-	Aug 2	&	\cbl Purdue		&	\cg NDIA Hypersonics conference					\\
+  \cg Aug 5		-	Aug 9	&	\cg San Diego	&	\cg NDSEG conference							\\
+  \cg Aug 12	-	Aug 16	&	\cg Dayton		&	\cg Finish prelim report first draft			\\
+  \cg Aug 19	-	Aug 23	&	\cbl Purdue		&	\cg Prep 10$^{\circ}$ model						\\
+  \cg\hl{Aug 26	-	Aug 30}	&	\cbl\hl{Purdue}	&	\cg\hl{Run tunnel with 10$^{\circ}$ model and FLDI (entry 7)}				\\
+  \cg Sept 2	-	Sept 6	&	\cg Dayton		&	\cg Finish prelim presentation first draft, process data from entry 7\\
+  Sept 9	-	Sept 13		&	\cb Purdue		&	Process data from entry 7, start 2020 AIAA Aviation paper			\\
+  Sept 16	-	Sept 20		&	Dayton			&	Edit prelim report and practice presentation	\\
+  Sept 23	-	Sept 27		&   \cb Purdue		&   Take preliminary exam                         	\\
+  Sept 30	-	Oct 4		&   Dayton			&   Create glow perturber model, work on thesis chapter 6				\\
+  Oct 7		-	Oct 11		&   \cb Purdue		&   Prep 10$^{\circ}$ model for AFRL entry         	\\
+  Oct 15	-	Oct 18		&   Dayton			&   Work on thesis chapter 6                       	\\
+  \hl{Oct 21	-	Oct 25}	&   \hl{Dayton}		&   \hl{AFRL tunnel with 10$^{\circ}$ model to get Schlieren and PCB data (entry 8)}\\
+  Oct 28	-	Nov 1		&	\cb Purdue		&	Prep 10$^{\circ}$ model							\\
+  \hl{Nov 4	-	Nov 8}		&	\cb\hl{Purdue}	&	\hl{Run tunnel with 10$^{\circ}$ model and FLDI (entry 9)}				\\
+  Nov 11	-	Nov 15		&	Dayton			&	Process data from entry 9						\\
+  Nov 18	-	Nov 22		&	\cb Purdue		&	Edit and submit final manuscript for 2020 AIAA SciTech					\\
+  Nov 25	-	Nov 29		&   Dayton			&   Thanksgiving, family visiting                  	\\
+  Dec 2		-	Dec 6		&	\cb Purdue		&	Prep 10$^{\circ}$ model							\\
+  \hl{Dec 9	-	Dec 13}		&	\cb\hl{Purdue}	&	\hl{Run tunnel with 10$^{\circ}$ model and Schlieren/Kulites/oil flow (entry 10)}\\
+  Dec 16	-	Dec 20		&	Dayton			&	Process data from entry 10						\\
+  Dec 23	-	Dec 27		&   New York		&   Christmas Vacation			                  	\\
+  Dec 30	-	Jan 3		&   Dayton			&   Prep for AIAA SciTech		                  	\\
   \hline  
   \textbf{2020 Dates}   	&   \textbf{Location}	&   \textbf{Work}                              	\\
   \hline
-  Jan 6		-	Jan 10	&	Orlando				&	AIAA SciTech conference?						\\
+  Jan 6		-	Jan 10	&	Orlando				&	AIAA SciTech conference							\\
   Winter and Spring     &   \tb{Purdue}/Dayton	&   Run 10$^{\circ}$ cone with glow perturber		\\
-  Spring				&	\tb{Purdue}/Dayton	&	Write 2021 AIAA Scitech abstract (glow perturber)				\\
+  Spring				&	\tb{Purdue}/Dayton	&	Write 2021 AIAA SciTech abstract (glow perturber)				\\
   Jun 15	-	Jun 19	&	Reno				&	AIAA Aviation conference?						\\
-  Summer				&   \tb{Purdue}/Dayton	&   Run cone with slice and flap 	                \\
-  Spring				&	\tb{Purdue}/Dayton	&	Write 2021 AIAA Aviation abstract (axisymmetric vs. 3d separation)			\\
+  Summer				&   \tb{Purdue}/Dayton	&   More 10$^{\circ}$ cone with glow perturber tests\\
+  Summer				&   \tb{Purdue}/Dayton	&   Run PEEK 3.5$^{\circ}$ cone-cylinder-flare 		\\
+  Spring				&	\tb{Purdue}/Dayton	&	Write 2021 AIAA Aviation abstract OR AIAA journal paper (separation vs. no separation)			\\
   Fall                  &   \tb{Purdue}/Dayton  &   Write thesis                                  	\\
   \hline  
   \textbf{2021 Dates}	&   \textbf{Location}   &   \textbf{Work}                                 	\\
